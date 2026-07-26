@@ -1,11 +1,11 @@
 <h1 align="center">Hi 👋, I'm Ashwanth S</h1>
 
 <h3 align="center">
-💻 Full Stack Developer | Java | Spring Boot | React | MERN Stack
+💻 Full Stack Web Developer | Java | Spring Boot | React | MERN Stack
 </h3>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=900&lines=Full+Stack+Developer;Java+%7C+Spring+Boot+%7C+React+Developer;MERN+Stack+Developer;Passionate+Problem+Solver;Always+Learning+New+Technologies" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=900&lines=Full+Stack+Web+Developer;Java+%7C+Spring+Boot+Developer;React+%7C+MERN+Stack+Developer;Passionate+Problem+Solver;Always+Learning+New+Technologies" />
 </p>
 
 ---
@@ -13,7 +13,7 @@
 # 👨‍💻 About Me
 
 - 🎓 BE Computer Science Engineering Graduate
-- 💻 Passionate Full Stack Developer
+- 💻 Passionate Full Stack Web Developer
 - 🌱 Currently learning Spring Boot, System Design & Cloud Technologies
 - 🚀 Interested in Full Stack Web Development
 - 📱 Love building modern and responsive web applications
@@ -35,7 +35,7 @@
 </a>
 
 <a href="https://github.com/Ashwanth3637">
-<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
 </a>
 
 </p>
@@ -47,6 +47,22 @@
 <p align="center">
 
 <img src="https://skillicons.dev/icons?i=java,spring,html,css,js,react,nodejs,express,mongodb,mysql,bootstrap,tailwind,git,github,vscode,postman,docker,figma"/>
+
+</p>
+
+---
+
+# 🛠 Tools
+
+<p>
+
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
+<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white"/>
 
 </p>
 
@@ -69,13 +85,9 @@ A complete Cab & Travel Booking Management System developed using React, Spring 
 - Vehicle Management
 - Reports & Analytics
 
-**Tech Stack**
+### Tech Stack
 
-`React`
-`Java`
-`Spring Boot`
-`MySQL`
-`Bootstrap`
+`React` `Java` `Spring Boot` `MySQL` `Bootstrap`
 
 ---
 
@@ -92,11 +104,9 @@ A Full Stack Expense Tracker application with secure authentication.
 - Charts
 - User Authentication
 
-**Tech Stack**
+### Tech Stack
 
-`Spring Boot`
-`React`
-`MySQL`
+`React` `Spring Boot` `MySQL`
 
 ---
 
@@ -104,7 +114,7 @@ A Full Stack Expense Tracker application with secure authentication.
 
 Machine Learning project for detecting fake product reviews using NLP and Transformer Models.
 
-### Tech Used
+### Tech Stack
 
 - Python
 - BERT
@@ -157,14 +167,14 @@ Machine Learning project for detecting fake product reviews using NLP and Transf
 
 ---
 
-# 🛠 Languages
+# 💻 Languages
 
 <p>
 
-<img src="https://img.shields.io/badge/Java-orange?style=for-the-badge&logo=java"/>
-<img src="https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge&logo=javascript"/>
-<img src="https://img.shields.io/badge/Python-blue?style=for-the-badge&logo=python"/>
-<img src="https://img.shields.io/badge/SQL-red?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
 
 </p>
 
@@ -175,9 +185,9 @@ Machine Learning project for detecting fake product reviews using NLP and Transf
 <p>
 
 <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react"/>
-<img src="https://img.shields.io/badge/SpringBoot-6DB33F?style=for-the-badge&logo=springboot"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js"/>
-<img src="https://img.shields.io/badge/Express-black?style=for-the-badge&logo=express"/>
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white"/>
 
 </p>
 
@@ -197,8 +207,8 @@ Machine Learning project for detecting fake product reviews using NLP and Transf
 
 # 🎯 2026 Goals
 
-- ✅ Crack Product-Based Company
-- ✅ Become a Full Stack Developer
+- ✅ Crack a Product-Based Company
+- ✅ Become a Full Stack Web Developer
 - ✅ Contribute to Open Source
 - ✅ Learn Cloud Computing
 - ✅ Master Spring Boot
@@ -208,9 +218,11 @@ Machine Learning project for detecting fake product reviews using NLP and Transf
 
 # 💡 Quote
 
-> "First, solve the problem. Then, write the code."
+> **"First, solve the problem. Then, write the code."** — John Johnson
 
 ---
+
+# 👀 Profile Views
 
 <p align="center">
 
